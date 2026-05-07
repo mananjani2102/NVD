@@ -1,0 +1,1 @@
+{\n  \"name\": \"nvd-project\",\n  \"version\": \"1.0.0\",\n  \"scripts\": {\n    \"install-all\": \"cd backend && npm install && cd ../frontend && npm install\",\n    \"start\": \"node backend/server.js\",\n    \"build\": \"cd frontend && npm run build\"\n  }\n}
