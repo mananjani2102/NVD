@@ -62,4 +62,3 @@ export const useAuthForm = (error, isLoginPage = false) => {
     closeError,
   };
 };
-\n\n// TODO: Implement core logic for useAuthForm.js\n
