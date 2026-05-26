@@ -219,4 +219,3 @@ const AuthInput = ({
 };
 
 export default AuthInput;
-\n\n// TODO: Implement core logic for AuthInput.jsx\n
