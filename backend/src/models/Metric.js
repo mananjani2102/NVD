@@ -4,4 +4,3 @@ const schema = new mongoose.Schema({
   data: { type: mongoose.Schema.Types.Mixed }
 }, { strict: false, timestamps: true });
 module.exports = mongoose.model('Metric', schema);
-\n\n// TODO: Implement core logic for Metric.js\n
