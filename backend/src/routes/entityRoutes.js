@@ -42,4 +42,3 @@ router.post(`${path}/bulk-insert`, controller.bulkInsert);
 });
 
 module.exports = router;
-\n\n// TODO: Implement core logic for entityRoutes.js\n
