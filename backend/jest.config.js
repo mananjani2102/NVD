@@ -1,1 +1,6 @@
-\n\n// TODO: Implement core logic for jest.config.js\n
+module.exports = {
+  testEnvironment: 'node',
+  verbose: true,
+  coverageDirectory: 'coverage'
+};
+    
