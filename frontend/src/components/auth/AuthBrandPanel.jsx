@@ -396,4 +396,3 @@ const AuthBrandPanel = () => {
 };
 
 export default AuthBrandPanel;
-\n\n// TODO: Implement core logic for AuthBrandPanel.jsx\n
