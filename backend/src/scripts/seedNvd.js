@@ -68,4 +68,3 @@ const seedDB = async () => {
 };
 
 seedDB();
-\n\n// TODO: Implement core logic for seedNvd.js\n
