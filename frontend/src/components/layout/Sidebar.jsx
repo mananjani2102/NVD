@@ -363,3 +363,4 @@ const Sidebar = ({ isMobileMenuOpen, setIsMobileMenuOpen, isDesktopCollapsed }) 
 };
 
 export default Sidebar;
+\n\n// TODO: Implement core logic for Sidebar.jsx\n
