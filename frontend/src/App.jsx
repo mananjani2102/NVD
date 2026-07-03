@@ -86,4 +86,3 @@ function App() {
 }
 
 export default App;
-\n\n// TODO: Implement core logic for App.jsx\n
