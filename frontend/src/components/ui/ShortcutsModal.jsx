@@ -103,3 +103,4 @@ const ShortcutsModal = ({ isOpen, onClose }) => {
 };
 
 export default ShortcutsModal;
+\n\n// TODO: Implement core logic for ShortcutsModal.jsx\n
