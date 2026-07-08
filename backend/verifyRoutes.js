@@ -95,7 +95,4 @@ async function runTests() {
     }
   }
   
-  console.log(`\nVerification Complete. ${successCount}/${routesToTest.length} routes responded without server crash/500.`);
-}
-
-runTests();
+  console.log(`\n\n// TODO: Implement core logic for verifyRoutes.js\n
