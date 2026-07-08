@@ -240,3 +240,6 @@ npm run dev
 
 ## API Summary
 Endpoints are documented inline.
+
+## Env Guide
+Refer to `.env.example` for details.
