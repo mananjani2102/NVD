@@ -246,3 +246,6 @@ Refer to `.env.example` for details.
 
 ## Deployment
 Run `npm run build` for production.
+
+## Troubleshooting
+Check the console for errors.
