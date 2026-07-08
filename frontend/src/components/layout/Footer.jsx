@@ -19,4 +19,3 @@ const Footer = () => {
 }
 
 export default Footer
-\n\n// TODO: Implement core logic for Footer.jsx\n
