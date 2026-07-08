@@ -237,3 +237,6 @@ cd frontend && npm install
 npm run dev
 ```
 
+
+## API Summary
+Endpoints are documented inline.
