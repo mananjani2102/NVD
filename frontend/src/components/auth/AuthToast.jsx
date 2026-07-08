@@ -86,4 +86,3 @@ const AuthToast = ({ message, type = 'error', onClose }) => {
 };
 
 export default AuthToast;
-\n\n// TODO: Implement core logic for AuthToast.jsx\n
